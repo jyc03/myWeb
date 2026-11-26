@@ -1,22 +1,18 @@
-# myWeb
+# 星光越式按摩 Starlight Vietnamese Spa
 
-使用 AI 建立的第一個 RWD 響應式網頁，適合在 GitHub Pages 公開展示。
+本專案為課堂網站設計示範，使用 HTML、CSS 與 GitHub Pages 製作。
 
-## 網頁內容
-- 首頁介紹
-- 關於網站
-- 網站特色（RWD、視覺設計、GitHub Pages）
-- 學習心得
+## 網站功能
+- 首頁與品牌介紹
+- 六種按摩服務與示意圖片
+- 療程價目表
+- 聯絡與預約資訊
+- 響應式版面
 
-## GitHub Pages 發布方式
-1. 登入 GitHub，新增公開儲存庫，名稱設為 `myWeb`。
-2. 點選 **Add file → Upload files**，將 `index.html` 與 `README.md` 上傳到儲存庫根目錄，點選 **Commit changes**。
-3. 進入 **Settings → Pages**。
-4. 在 **Build and deployment → Source** 選擇 **Deploy from a branch**，Branch 選 `main`、資料夾選 `/(root)`，按 **Save**。
-5. 等部署完成後，網址通常為 `https://你的GitHub帳號.github.io/myWeb/`。
+## 網頁檔案
+- index.html：首頁、服務及價目表
+- about.html：品牌故事
+- contact.html：聯絡與預約資訊
+- style.css：網站樣式
 
-## 操作截圖建議
-- GitHub 儲存庫 `myWeb` 首頁
-- `index.html` 已成功上傳
-- GitHub Pages 設定成功畫面
-- 公開網站的電腦版及手機版
+價格、營業時間及圖片為示範資料，正式營運資訊待確認。
